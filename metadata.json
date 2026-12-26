@@ -1,0 +1,7 @@
+{
+  "name": "Classement des Collèges",
+  "description": "Consultez le classement et les indicateurs de performance des collèges de France basés sur les données officielles de data.gouv.fr.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
