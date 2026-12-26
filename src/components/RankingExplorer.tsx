@@ -66,14 +66,14 @@ export default function RankingExplorer({ fixedDepartment, fixedQuery }: Ranking
 
   return (
     <div className="space-y-6">
-      <div className="flex flex-wrap gap-4 justify-between items-center">
-        <div className="flex bg-slate-100 rounded-lg p-1 w-fit">
+      <div className="flex flex-wrap gap-3 justify-between items-center">
+        <div className="flex flex-wrap bg-slate-100 rounded-lg p-1 w-fit max-w-full overflow-x-auto">
           {["Tous", "PUBLIC", "PRIVE"].map((s) => (
             <button
               key={s}
               onClick={() => setSecteur(s)}
               className={cn(
-                "px-3 py-1.5 rounded-md text-sm font-medium transition-colors",
+                "min-h-[38px] px-3 py-1.5 rounded-md text-sm font-medium transition-colors whitespace-nowrap",
                 secteur === s ? "bg-white shadow-sm text-blue-600" : "text-slate-500"
               )}
             >

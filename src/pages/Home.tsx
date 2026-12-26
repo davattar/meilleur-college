@@ -147,14 +147,14 @@ export default function Home() {
   return (
     <div className="space-y-12">
       {/* Hero Section */}
-      <section className="relative py-20 overflow-hidden bg-slate-900">
+      <section className="relative py-12 md:py-20 overflow-hidden bg-slate-900">
         <div className="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-blue-500 via-transparent to-transparent"></div>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="text-center max-w-3xl mx-auto space-y-6">
             <motion.h1
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
-              className="text-4xl md:text-6xl font-display font-bold text-white tracking-tight"
+              className="text-3xl sm:text-4xl md:text-6xl font-display font-bold text-white tracking-tight"
             >
               Trouvez le meilleur collège pour votre enfant
             </motion.h1>
@@ -184,7 +184,7 @@ export default function Home() {
                   onChange={(e) => setSearchQuery(e.target.value)}
                 />
               </div>
-              <button className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-xl font-semibold transition-all shadow-lg shadow-blue-900/20">
+              <button className="min-h-[44px] bg-blue-600 hover:bg-blue-700 text-white px-8 py-3.5 rounded-xl font-semibold transition-all shadow-lg shadow-blue-900/20">
                 Rechercher
               </button>
             </motion.form>

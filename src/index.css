@@ -7,7 +7,30 @@
 }
 
 @layer base {
+  html,
+  body {
+    overflow-x: clip;
+    -webkit-tap-highlight-color: transparent;
+  }
+
   body {
     @apply bg-slate-50 text-slate-900 font-sans;
+  }
+
+  button,
+  a {
+    touch-action: manipulation;
+  }
+
+  footer {
+    padding-bottom: max(3rem, env(safe-area-inset-bottom));
+  }
+
+  @media (max-width: 767px) {
+    input,
+    select,
+    textarea {
+      font-size: 16px !important;
+    }
   }
 }
