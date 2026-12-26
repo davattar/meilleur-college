@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://davattar.github.io/meilleur-college/sitemap.xml
